@@ -9,6 +9,7 @@ Các thẻ trong Struct2 :
 ---> Thẻ này dùng để lấy giá trị message.properties
 
 ![](http://cdn.dzone.com/static/images/vaannila/struts2/UITag1Pic1.gif)
+
 <s:form action="Register">
 
 <s:textfield name="userName" label="User Name" />
