@@ -7,3 +7,4 @@ Các thẻ trong Struct2 :
 <s:text name="error.message.check" />
 
 ---> Thẻ này dùng để lấy giá trị message.properties
+![](http://cdn.dzone.com/static/images/vaannila/struts2/UITag1Pic1.gif)
